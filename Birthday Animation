@@ -1,0 +1,46 @@
+import pygame
+pygame.init()
+WIDTH=600
+HEIGHT=600
+TITLE="Birthday Animation"
+screen=pygame.display.set_mode((WIDTH,HEIGHT))
+pygame.display.set_caption(TITLE)
+
+bg1=pygame.image.load("birthdayimg1.jpg")
+bg2=pygame.image.load("birthdayimg2.jpg")
+bg3=pygame.image.load("birthdayimg3.jpg")
+run=True
+while run==True:
+    screen.blit(bg1,(0,0))
+    font=pygame.font.SysFont("Impact",80)
+    message1=font.render("Happy Birthday",True,"Blue")
+    screen.blit(message1,(50,50))
+
+    pygame.display.update()
+    pygame.time.delay(3000)
+
+    screen.blit(bg2,(0,0))
+    font=pygame.font.SysFont("Impact",45)
+    message2=font.render("Wishing You Joy And Laughter",True,"Red")
+    screen.blit(message2,(40,50))
+    
+    pygame.display.update()
+    pygame.time.delay(3000)
+
+    screen.blit(bg3,(0,0))
+    font=pygame.font.SysFont("Impact",40)
+    message3=font.render("From Jaguar96"
+                         "JetLearn Coding",True,"Black")
+    screen.blit(message3,(40,50))
+
+    pygame.display.update()
+    pygame.time.delay(3000)
+
+
+    
+    for event in pygame.event.get():
+        if event.type==pygame.QUIT:
+            run=False
+    pygame.display.update()
+
+ 
